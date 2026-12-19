@@ -5,7 +5,7 @@ lang: pt-BR
 
 # Política de privacidade do Lume
 
-Vigente a partir de 17 de dezembro de 2026.
+Vigente a partir de 18 de dezembro de 2026.
 
 O Lume é um app para criar o hábito de ler. Ele foi feito para guardar seus dados de leitura no
 seu próprio celular, sem conta, sem servidor do Lume e sem rastreamento. Esta política explica, em
@@ -18,10 +18,11 @@ Geral de Proteção de Dados (Lei nº 13.709/2018, a LGPD).
 - O Lume não tem servidor próprio e não recebe nenhum dado seu.
 - Não há anúncios, nem ferramentas de análise de uso, nem de relatório de falhas que recebam dados
   de leitura.
-- A internet só é usada em três casos: quando você busca um livro (no Google Books e, como
+- A internet só é usada em quatro casos: quando você busca um livro (no Google Books e, como
   reserva para um ISBN, em dois catálogos abertos); para guardar o backup no seu próprio Google
-  Drive, se você ativar; e pelo ML Kit, que lê o código de barras e o texto das citações por foto
-  e manda ao Google dados técnicos de diagnóstico (nunca a foto nem o texto).
+  Drive, se você ativar; pelo ML Kit, que lê o código de barras e o texto das citações por foto
+  e manda ao Google dados técnicos de diagnóstico (nunca a foto nem o texto); e pelo Google Play,
+  para mostrar os preços do Premium e conferir se você o comprou.
 - Você pode exportar ou apagar tudo pelo app, quando quiser.
 
 ## Quem é o responsável
@@ -104,8 +105,10 @@ daí, quem recebe depende de você. O arquivo de cópia não é criptografado: g
 
 ### Assinatura Premium
 
-Quando a assinatura estiver disponível, o pagamento é feito pelo Google Play. O Lume recebe só a
-confirmação de que a assinatura está ativa; os dados de pagamento ficam com o Google.
+O Premium é comprado pelo Google Play, como assinatura ou compra única. O pagamento e os dados
+dele ficam com o Google. O app pergunta ao Google Play, no próprio aparelho, quais compras do
+Premium a sua conta tem, e guarda no celular só se o Premium está ativo. Nenhum dado de leitura
+vai para o Google Play, e o Lume não tem servidor que receba a compra.
 
 ## O que o Lume não faz
 

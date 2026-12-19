@@ -5,7 +5,7 @@ lang: pt-BR
 
 # Termos de uso do Lume
 
-Vigentes a partir de 17 de dezembro de 2026.
+Vigentes a partir de 18 de dezembro de 2026.
 
 Estes termos valem para o uso do app Lume, desenvolvido por Lucas Nogueira. Ao instalar e
 usar o app, você concorda com eles. O tratamento dos seus dados está descrito na
@@ -23,10 +23,14 @@ seu celular; não há conta nem servidor do Lume.
   card de livro concluído, retrospectivas, estatísticas simples, backup, exportação e exclusão dos
   dados.
 - O Premium libera só as estatísticas avançadas. O app não mostra pop-ups de assinatura.
-- Quando a assinatura estiver disponível, ela será vendida pelo Google Play, com preço, período e
-  renovação mostrados antes da compra. Cancelamento, reembolso e cobrança seguem as regras do Google
-  Play e o Código de Defesa do Consumidor. Você pode cancelar a qualquer momento na sua conta do
-  Google Play; o Premium continua até o fim do período já pago.
+- O Premium é vendido pelo Google Play de três formas: assinatura mensal, assinatura anual ou
+  compra única (vitalícia). O preço e, nas assinaturas, o período e a renovação aparecem antes da
+  compra. Cancelamento, reembolso e cobrança seguem as regras do Google Play e o Código de Defesa do
+  Consumidor.
+- As assinaturas renovam sozinhas até você cancelar. Você pode cancelar a qualquer momento na sua
+  conta do Google Play; o Premium continua até o fim do período já pago.
+- A compra única não renova nem expira. Ela fica ligada à sua conta do Google Play: em outro
+  aparelho, use "Restaurar compras" na tela do Premium.
 - Se o Premium for cancelado ou expirar, nada do plano grátis deixa de funcionar e nenhum dado é
   apagado.
 
