@@ -5,7 +5,7 @@ lang: pt-BR
 
 # Política de privacidade do Lume
 
-Vigente a partir de 18 de dezembro de 2026.
+Vigente a partir de 25 de dezembro de 2026.
 
 O Lume é um app para criar o hábito de ler. Ele foi feito para guardar seus dados de leitura no
 seu próprio celular, sem conta, sem servidor do Lume e sem rastreamento. Esta política explica, em
@@ -34,14 +34,15 @@ privacidade ou exercer seus direitos, escreva para lucascalvesnog@gmail.com.
 
 Para funcionar, o app guarda na área privada dele no aparelho:
 
-- **Livros:** título, autores, número de páginas ou forma de acompanhar o progresso, ISBN quando
-  houver, a capa (um endereço de imagem do catálogo ou uma foto que você tirou ou escolheu) e se o
-  livro é favorito.
+- **Livros:** título, autores, gênero (se o catálogo trouxer ou você informar), número de páginas ou
+  forma de acompanhar o progresso, ISBN quando houver, a capa (um endereço de imagem do catálogo ou
+  uma foto que você tirou ou escolheu) e se o livro é favorito.
 - **Leituras:** o estado de cada livro (quero ler, lendo, lido, abandonado) e as datas de início e
   fim.
 - **Sessões de leitura:** quando cada sessão começou e terminou, as pausas e a página ou posição em
   que você parou.
-- **Metas:** a meta diária de minutos ou páginas e desde quando ela vale.
+- **Metas:** a meta diária de minutos ou páginas, desde quando ela vale e, se você quiser, a meta de
+  livros por ano.
 - **Citações:** os trechos que você guardou de cada livro, com a página ou a posição, se você informar.
 - **Preferências:** o horário e o estado do lembrete diário, o tema escolhido e o plano (grátis ou
   Premium).
@@ -99,9 +100,11 @@ celular. Isso é controlado pelas configurações do Android e segue as regras d
 
 ### Arquivos que você exporta ou compartilha
 
-Quando você exporta uma cópia, o arquivo vai para o lugar que você escolher. Quando compartilha a
-imagem de um livro concluído ou de uma retrospectiva, ela vai para o app que você escolher. A partir
-daí, quem recebe depende de você. O arquivo de cópia não é criptografado: guarde-o com cuidado.
+Quando você exporta uma cópia, o arquivo vai para o lugar que você escolher. Quando compartilha uma
+imagem (de um livro concluído, de uma retrospectiva ou de uma citação, por exemplo), ela vai para o app
+que você escolher. A partir daí, quem recebe depende de você. Junto da imagem vai um texto com o link do
+Lume no Google Play, igual para todo mundo, que você pode desligar na mesma tela. O arquivo de cópia não
+é criptografado: guarde-o com cuidado.
 
 ### Assinatura Premium
 
@@ -123,7 +126,7 @@ vai para o Google Play, e o Lume não tem servidor que receba a compra.
 - **Notificações:** para o lembrete diário e para mostrar a sessão de leitura em andamento.
 - **Iniciar depois de reiniciar o aparelho:** para reagendar o lembrete.
 - **Serviço em primeiro plano e manter o aparelho ativo:** pedidas pela ferramenta do Android que
-  agenda tarefas em segundo plano, usada para o backup semanal e para atualizar o widget.
+  agenda tarefas em segundo plano, usada para o backup semanal e para atualizar os widgets.
 - **Armazenamento (só no Android 9 ou anterior):** para salvar a imagem do livro concluído na
   galeria. Nas versões mais novas, o Android não pede essa permissão.
 - **Câmera:** para ler o código de barras do livro e para fotografar a capa ou a página de uma

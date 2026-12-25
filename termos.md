@@ -5,7 +5,7 @@ lang: pt-BR
 
 # Termos de uso do Lume
 
-Vigentes a partir de 18 de dezembro de 2026.
+Vigentes a partir de 25 de dezembro de 2026.
 
 Estes termos valem para o uso do app Lume, desenvolvido por Lucas Nogueira. Ao instalar e
 usar o app, você concorda com eles. O tratamento dos seus dados está descrito na
@@ -19,10 +19,14 @@ seu celular; não há conta nem servidor do Lume.
 
 ## Plano grátis e Premium
 
-- São sempre grátis, sem limite: livros, sessões, cronômetro, metas, sequência, lembretes, widget,
-  card de livro concluído, retrospectivas, estatísticas simples, backup, exportação e exclusão dos
+- São sempre grátis, sem limite: livros, sessões, cronômetro, metas, sequência, lembretes, o
+  widget da sequência, card de livro concluído, retrospectivas, estatísticas simples, backup, exportação e exclusão dos
   dados.
-- O Premium libera só as estatísticas avançadas. O app não mostra pop-ups de assinatura.
+- O Premium libera as estatísticas avançadas (mapa do ano, previsão de término, velocidade de
+  leitura, tempo por autor, gênero, mês e horário, recordes e comparações entre meses e anos),
+  quatro widgets a mais (livro atual, varal do mês, meta do ano e um com tudo junto) e a aparência do
+  app: três temas, duas lâmpadas e três ícones além dos de sempre. O app não mostra pop-ups de
+  assinatura.
 - O Premium é vendido pelo Google Play de três formas: assinatura mensal, assinatura anual ou
   compra única (vitalícia). O preço e, nas assinaturas, o período e a renovação aparecem antes da
   compra. Cancelamento, reembolso e cobrança seguem as regras do Google Play e o Código de Defesa do
@@ -32,7 +36,8 @@ seu celular; não há conta nem servidor do Lume.
 - A compra única não renova nem expira. Ela fica ligada à sua conta do Google Play: em outro
   aparelho, use "Restaurar compras" na tela do Premium.
 - Se o Premium for cancelado ou expirar, nada do plano grátis deixa de funcionar e nenhum dado é
-  apagado.
+  apagado. Os widgets Premium que estiverem na tela inicial voltam a mostrar só uma prévia, e o app
+  volta ao tema, à lâmpada e ao ícone de sempre. Sua escolha fica guardada para quando o plano voltar.
 
 ## Seus dados e seus backups
 
