@@ -5,7 +5,7 @@ lang: pt-BR
 
 # Política de privacidade do Lume
 
-Vigente a partir de 25 de dezembro de 2026.
+Vigente a partir de 26 de dezembro de 2026.
 
 O Lume é um app para criar o hábito de ler. Ele foi feito para guardar seus dados de leitura no
 seu próprio celular, sem conta, sem servidor do Lume e sem rastreamento. Esta política explica, em
@@ -123,7 +123,9 @@ vai para o Google Play, e o Lume não tem servidor que receba a compra.
 
 ## Permissões do Android
 
-- **Notificações:** para o lembrete diário e para mostrar a sessão de leitura em andamento.
+- **Notificações:** para o lembrete diário e para mostrar a sessão de leitura em andamento. No Android
+  16 ou mais novo, com o Premium, a sessão pode aparecer também na barra de status e na tela bloqueada
+  como notificação ao vivo; você pode desligar isso nos ajustes do Android.
 - **Iniciar depois de reiniciar o aparelho:** para reagendar o lembrete.
 - **Serviço em primeiro plano e manter o aparelho ativo:** pedidas pela ferramenta do Android que
   agenda tarefas em segundo plano, usada para o backup semanal e para atualizar os widgets.
